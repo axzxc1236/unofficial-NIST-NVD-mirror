@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:cisco:unified_computing_system_central_software:1.0:*:*:*:*:*:*:*",
   "cpeNameId": "B3316AEC-BC90-4578-AD93-A0E38FE32371",
-  "lastModified": "2014-02-24T17:57:07.543",
+  "lastModified": "2026-11-30T17:23:46.227",
   "created": "2014-02-24T17:51:18.613",
   "titles": [
     {
@@ -13,6 +13,12 @@
   "refs": [
     {
       "ref": "http://software.cisco.com/download/release.html?mdfid=284308174&softwareid=284308194&release=1.1%281b%29&relind=AVAILABLE&rellifecycle=&reltype=latest"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:cisco:ucs_central_software:1.0:*:*:*:*:*:*:*",
+      "cpeNameId": "66C65450-94C8-47FE-A79B-046BAA0D1D73"
     }
   ]
 }

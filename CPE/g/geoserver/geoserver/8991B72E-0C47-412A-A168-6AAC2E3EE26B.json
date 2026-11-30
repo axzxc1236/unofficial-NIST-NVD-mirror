@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:geoserver:geoserver:2.10.5:*:*:*:*:*:*:*",
   "cpeNameId": "8991B72E-0C47-412A-A168-6AAC2E3EE26B",
-  "lastModified": "2023-02-17T15:58:15.873",
+  "lastModified": "2026-11-30T19:13:22.273",
   "created": "2023-02-17T14:36:51.367",
   "titles": [
     {
@@ -14,6 +14,12 @@
     {
       "ref": "https://geoserver.org/download/",
       "type": "Version"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.10.5:*:*:*:*:*:*:*",
+      "cpeNameId": "D218DADB-3FE8-4815-B587-8C4DCAAE9CB2"
     }
   ]
 }

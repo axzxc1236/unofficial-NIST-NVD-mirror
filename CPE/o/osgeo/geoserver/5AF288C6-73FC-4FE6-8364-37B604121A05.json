@@ -2,12 +2,36 @@
   "deprecated": false,
   "cpeName": "cpe:2.3:a:osgeo:geoserver:2.26.2:*:*:*:*:*:*:*",
   "cpeNameId": "5AF288C6-73FC-4FE6-8364-37B604121A05",
-  "lastModified": "2025-08-27T19:16:15.807",
+  "lastModified": "2026-11-30T19:13:22.273",
   "created": "2025-08-27T19:16:15.807",
   "titles": [
     {
       "title": "OSGeo GeoServer 2.26.2",
       "lang": "en"
+    }
+  ],
+  "refs": [
+    {
+      "ref": "https://www.osgeo.org/",
+      "type": "Vendor"
+    },
+    {
+      "ref": "http://geoserver.org/",
+      "type": "Product"
+    },
+    {
+      "ref": "https://github.com/geoserver/geoserver/releases",
+      "type": "Change Log"
+    },
+    {
+      "ref": "https://github.com/geoserver/geoserver",
+      "type": "Product"
+    }
+  ],
+  "deprecates": [
+    {
+      "cpeName": "cpe:2.3:a:geoserver:geoserver:2.26.2:*:*:*:*:*:*:*",
+      "cpeNameId": "EF846B5F-B4F8-44F3-B48D-4ED40DCC59A8"
     }
   ]
 }

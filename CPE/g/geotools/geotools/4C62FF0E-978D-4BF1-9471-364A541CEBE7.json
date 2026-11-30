@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:geotools:geotools:18.3:*:*:*:*:*:*:*",
   "cpeNameId": "4C62FF0E-978D-4BF1-9471-364A541CEBE7",
-  "lastModified": "2023-02-17T17:17:07.103",
+  "lastModified": "2026-11-30T19:11:06.747",
   "created": "2023-02-17T17:11:53.510",
   "titles": [
     {
@@ -18,6 +18,12 @@
     {
       "ref": "https://sourceforge.net/projects/geotools/files/",
       "type": "Version"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geotools:18.3:*:*:*:*:*:*:*",
+      "cpeNameId": "3076B164-8021-42B7-A4D3-FC9115E4EA0F"
     }
   ]
 }

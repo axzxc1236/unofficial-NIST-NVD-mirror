@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:cisco:unified_computing_system_central_software:1.3\\(0.99\\):*:*:*:*:*:*:*",
   "cpeNameId": "D00778C8-51BB-47A1-A682-899E820263EB",
-  "lastModified": "2015-08-03T15:33:17.570",
+  "lastModified": "2026-11-30T17:23:46.227",
   "created": "2015-07-29T15:07:36.523",
   "titles": [
     {
@@ -13,6 +13,12 @@
   "refs": [
     {
       "ref": "http://www.cisco.com/c/en/us/products/servers-unified-computing/ucs-central-software/index.html"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:cisco:ucs_central_software:1.3\\(0.99\\):*:*:*:*:*:*:*",
+      "cpeNameId": "78CDE070-ECED-45BD-8714-5B98CF14DF95"
     }
   ]
 }

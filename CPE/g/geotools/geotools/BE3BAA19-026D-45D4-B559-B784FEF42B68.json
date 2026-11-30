@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:geotools:geotools:28.2:*:*:*:*:*:*:*",
   "cpeNameId": "BE3BAA19-026D-45D4-B559-B784FEF42B68",
-  "lastModified": "2023-05-02T19:49:46.037",
+  "lastModified": "2026-11-30T19:11:06.747",
   "created": "2023-03-01T15:40:09.490",
   "titles": [
     {
@@ -18,6 +18,12 @@
     {
       "ref": "https://github.com/geotools/geotools/releases",
       "type": "Change Log"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geotools:28.2:*:*:*:*:*:*:*",
+      "cpeNameId": "66B4CFEA-270A-4EC3-96DF-9B11BE0A8A91"
     }
   ]
 }

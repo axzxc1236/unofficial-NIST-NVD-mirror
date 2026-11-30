@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:cisco:unified_computing_system_central_software:1.0_base:*:*:*:*:*:*:*",
   "cpeNameId": "D3AE12B9-A6AF-4A61-B5E7-01C2938EA2CC",
-  "lastModified": "2015-05-11T15:58:57.200",
+  "lastModified": "2026-11-30T17:23:46.227",
   "created": "2015-05-07T13:19:14.200",
   "titles": [
     {
@@ -13,6 +13,12 @@
   "refs": [
     {
       "ref": "http://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20150506-ucsc"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:cisco:ucs_central_software:1.0:*:*:*:*:*:*:*",
+      "cpeNameId": "66C65450-94C8-47FE-A79B-046BAA0D1D73"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "deprecated": false,
   "cpeName": "cpe:2.3:a:osgeo:geoserver:2.19.2:*:*:*:*:*:*:*",
   "cpeNameId": "930FD942-AF9A-4936-8C18-8E851BB4E41F",
-  "lastModified": "2022-04-27T23:15:08.540",
+  "lastModified": "2026-11-30T19:13:22.273",
   "created": "2022-04-21T15:37:18.773",
   "titles": [
     {
@@ -26,6 +26,12 @@
     {
       "ref": "https://github.com/geoserver/geoserver",
       "type": "Product"
+    }
+  ],
+  "deprecates": [
+    {
+      "cpeName": "cpe:2.3:a:geoserver:geoserver:2.19.2:*:*:*:*:*:*:*",
+      "cpeNameId": "08A8279D-23AA-43F5-A45C-41F99717FE2F"
     }
   ]
 }

@@ -2,11 +2,15 @@
   "matchCriteriaId": "6112339F-79B4-4735-B2BE-345BE4F81FD4",
   "criteria": "cpe:2.3:a:osgeo:geoserver:*:*:*:*:*:*:*:*",
   "versionEndExcluding": "2.25.0",
-  "lastModified": "2025-08-27T19:16:15.807",
+  "lastModified": "2026-11-30T19:14:34.723",
   "cpeLastModified": "2025-08-25T21:45:23.603",
   "created": "2025-08-25T21:45:23.603",
   "status": "Active",
   "matches": [
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:-:*:*:*:*:*:*:*",
+      "cpeNameId": "5AE74067-F5F6-4E64-BB0A-1232703BCEA0"
+    },
     {
       "cpeName": "cpe:2.3:a:osgeo:geoserver:2.0.0:*:*:*:*:*:*:*",
       "cpeNameId": "9D0425B7-DF0F-421C-BA81-B77C8AC36C37"
@@ -392,6 +396,10 @@
       "cpeNameId": "8DDEB343-4259-4412-B7C6-7FCB60847B13"
     },
     {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.11.5:*:*:*:*:*:*:*",
+      "cpeNameId": "D0AFAD49-04D1-4DE1-A88E-2604EAD66EAC"
+    },
+    {
       "cpeName": "cpe:2.3:a:osgeo:geoserver:2.12.0:-:*:*:*:*:*:*",
       "cpeNameId": "412671BF-D0CA-496F-AE9D-C2F7CE3ECB81"
     },
@@ -664,24 +672,148 @@
       "cpeNameId": "C4E66090-3186-4452-97B0-F0071EEC1F19"
     },
     {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.20.5:*:*:*:*:*:*:*",
+      "cpeNameId": "8F543961-6D8B-4760-BF0E-5F4F9FA2A037"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.20.6:*:*:*:*:*:*:*",
+      "cpeNameId": "83E68951-F66C-4020-811D-81FFA208C31B"
+    },
+    {
       "cpeName": "cpe:2.3:a:osgeo:geoserver:2.20.7:*:*:*:*:*:*:*",
       "cpeNameId": "E440C43B-1D21-4568-B387-BAD7AE450522"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.21.0:-:*:*:*:*:*:*",
+      "cpeNameId": "BA9263BA-33C7-418C-BD7E-C6E7106CF938"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.21.0:milestone0:*:*:*:*:*:*",
+      "cpeNameId": "796A8850-4C19-46FC-B514-3BC5C0ED8A63"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.21.0:rc:*:*:*:*:*:*",
+      "cpeNameId": "370176F7-B6AD-4D93-89DA-9CFD74054642"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.21.1:*:*:*:*:*:*:*",
+      "cpeNameId": "3C5BCF29-60A7-49DF-AA17-127E1E563C8C"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.21.2:*:*:*:*:*:*:*",
+      "cpeNameId": "6318AB03-9092-4639-ACCE-ECFEF8185BE4"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.21.3:*:*:*:*:*:*:*",
+      "cpeNameId": "BF647F29-F8C4-4DD9-9E0B-F9BC20DA8E40"
     },
     {
       "cpeName": "cpe:2.3:a:osgeo:geoserver:2.21.4:*:*:*:*:*:*:*",
       "cpeNameId": "D886B747-1F84-47E3-A69E-C8D03D0CBD84"
     },
     {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.21.5:*:*:*:*:*:*:*",
+      "cpeNameId": "EFB45B18-765C-41A5-9970-60604A4F2D26"
+    },
+    {
       "cpeName": "cpe:2.3:a:osgeo:geoserver:2.22.0:*:*:*:*:*:*:*",
       "cpeNameId": "9E9B7F31-24C9-4858-8236-A42AB5AE60EA"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.22.0:-:*:*:*:*:*:*",
+      "cpeNameId": "C1899ABE-D208-4F68-848F-98E8AA724E5E"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.22.0:milestone0:*:*:*:*:*:*",
+      "cpeNameId": "39129ED2-E088-4CD5-B9CB-D96F58DCB02A"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.22.0:rc:*:*:*:*:*:*",
+      "cpeNameId": "319AA971-1191-446E-86A5-8AC39135D568"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.22.1:*:*:*:*:*:*:*",
+      "cpeNameId": "4516605F-38A5-4E31-ACF7-E110618527C9"
     },
     {
       "cpeName": "cpe:2.3:a:osgeo:geoserver:2.22.2:*:*:*:*:*:*:*",
       "cpeNameId": "6E125D58-DD31-4B9D-B718-EFC681FF0E59"
     },
     {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.22.3:*:*:*:*:*:*:*",
+      "cpeNameId": "CE4EE170-F1B8-476B-8D43-E3D545674B4F"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.22.4:*:*:*:*:*:*:*",
+      "cpeNameId": "7257CA70-A6DE-47FB-A1BD-6A4453B75521"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.22.5:*:*:*:*:*:*:*",
+      "cpeNameId": "71881B42-FE6D-47D4-A4E3-8B313BD5841D"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.22.6:*:*:*:*:*:*:*",
+      "cpeNameId": "451926E3-F0D1-4FA9-8C0E-0723754A2A75"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.23.0:-:*:*:*:*:*:*",
+      "cpeNameId": "3450D849-7354-4BC4-8F35-7FA73E02D12E"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.23.0:rc1:*:*:*:*:*:*",
+      "cpeNameId": "530734DE-A176-4715-A6CF-FB96CC481F58"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.23.1:*:*:*:*:*:*:*",
+      "cpeNameId": "65E7F9CE-5A9C-44E0-80D2-408F7CB8CDDB"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.23.2:*:*:*:*:*:*:*",
+      "cpeNameId": "DD0CD429-E66E-412B-AC65-32B5C38DA85D"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.23.3:*:*:*:*:*:*:*",
+      "cpeNameId": "5AC5D928-E70D-48EC-BF71-EBFA4465F802"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.23.4:*:*:*:*:*:*:*",
+      "cpeNameId": "AD1D2CFE-84B1-4183-97F2-248B76548FD5"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.23.5:*:*:*:*:*:*:*",
+      "cpeNameId": "7DA73DE5-66B3-4810-B5DB-6B3D3A204E15"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.23.6:*:*:*:*:*:*:*",
+      "cpeNameId": "9FEE00E6-739A-4400-808B-F2BEB3CA7589"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.24.0:-:*:*:*:*:*:*",
+      "cpeNameId": "AECEF3C0-FE46-4B98-857C-E0588B395ADA"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.24.0:rc:*:*:*:*:*:*",
+      "cpeNameId": "0F2892F9-8F9B-43FB-9C8D-85DF00B4F89F"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.24.1:*:*:*:*:*:*:*",
+      "cpeNameId": "C59CABC4-9782-4D5D-B6B9-BF46DE67348E"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.24.2:*:*:*:*:*:*:*",
+      "cpeNameId": "C1BA4EB5-9274-4E23-9EF0-41444051176B"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.24.3:*:*:*:*:*:*:*",
+      "cpeNameId": "58B8FDC7-2D22-4A8E-BDD6-28ECA3FAC0FC"
+    },
+    {
       "cpeName": "cpe:2.3:a:osgeo:geoserver:2.24.4:*:*:*:*:*:*:*",
       "cpeNameId": "73B7EB49-5BAA-436D-91FE-111BD67B5DA7"
+    },
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.24.5:*:*:*:*:*:*:*",
+      "cpeNameId": "E8496D4D-E514-49C0-8E13-9D6F2B2523D4"
     }
   ]
 }

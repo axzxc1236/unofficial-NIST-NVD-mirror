@@ -1,13 +1,33 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:geoserver:geoserver:2.26.1:*:*:*:*:*:*:*",
   "cpeNameId": "75810B94-2CF4-48D5-AF85-6F64654568B0",
-  "lastModified": "2025-12-09T19:39:50.847",
+  "lastModified": "2026-11-30T19:13:22.273",
   "created": "2025-12-09T19:39:50.847",
   "titles": [
     {
       "title": "GeoServer 2.26.1",
       "lang": "en"
+    }
+  ],
+  "refs": [
+    {
+      "ref": "https://geoserver.org/",
+      "type": "Vendor"
+    },
+    {
+      "ref": "https://github.com/geoserver/geoserver/releases",
+      "type": "Change Log"
+    },
+    {
+      "ref": "https://github.com/geoserver/geoserver",
+      "type": "Product"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geoserver:2.26.1:*:*:*:*:*:*:*",
+      "cpeNameId": "B720CE48-C0BB-4027-BB58-EA0DB2C5D373"
     }
   ]
 }

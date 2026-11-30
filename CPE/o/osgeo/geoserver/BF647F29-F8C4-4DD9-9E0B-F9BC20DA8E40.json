@@ -2,7 +2,7 @@
   "deprecated": false,
   "cpeName": "cpe:2.3:a:osgeo:geoserver:2.21.3:*:*:*:*:*:*:*",
   "cpeNameId": "BF647F29-F8C4-4DD9-9E0B-F9BC20DA8E40",
-  "lastModified": "2026-06-18T18:44:10.573",
+  "lastModified": "2026-11-30T19:13:22.273",
   "created": "2026-06-18T18:44:10.573",
   "titles": [
     {
@@ -26,6 +26,12 @@
     {
       "ref": "https://github.com/geoserver/geoserver/releases",
       "type": "Change Log"
+    }
+  ],
+  "deprecates": [
+    {
+      "cpeName": "cpe:2.3:a:geoserver:geoserver:2.21.3:*:*:*:*:*:*:*",
+      "cpeNameId": "38FEB534-3356-4F6C-99A8-933AD0D05F8D"
     }
   ]
 }

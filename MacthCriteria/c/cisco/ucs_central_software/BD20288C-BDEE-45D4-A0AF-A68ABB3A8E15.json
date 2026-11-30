@@ -3,13 +3,21 @@
   "criteria": "cpe:2.3:a:cisco:ucs_central_software:*:*:*:*:*:*:*:*",
   "versionEndExcluding": "4.2\\(3c\\)",
   "lastModified": "2023-03-08T14:42:10.123",
-  "cpeLastModified": "2025-06-18T18:33:11.530",
+  "cpeLastModified": "2026-11-30T17:51:14.617",
   "created": "2023-03-08T14:42:10.123",
   "status": "Active",
   "matches": [
     {
+      "cpeName": "cpe:2.3:a:cisco:ucs_central_software:1.0:*:*:*:*:*:*:*",
+      "cpeNameId": "66C65450-94C8-47FE-A79B-046BAA0D1D73"
+    },
+    {
       "cpeName": "cpe:2.3:a:cisco:ucs_central_software:1.0\\(1a\\):*:*:*:*:*:*:*",
       "cpeNameId": "04E90985-5D0F-47F8-8867-8CF83D247136"
+    },
+    {
+      "cpeName": "cpe:2.3:a:cisco:ucs_central_software:1.1:*:*:*:*:*:*:*",
+      "cpeNameId": "9C555A8E-0060-459C-941E-1056116ADD1D"
     },
     {
       "cpeName": "cpe:2.3:a:cisco:ucs_central_software:1.1\\(1a\\):*:*:*:*:*:*:*",
@@ -38,6 +46,14 @@
     {
       "cpeName": "cpe:2.3:a:cisco:ucs_central_software:1.2\\(1f\\):*:*:*:*:*:*:*",
       "cpeNameId": "9E0931AF-CE70-4F85-9B38-96E2E00792F7"
+    },
+    {
+      "cpeName": "cpe:2.3:a:cisco:ucs_central_software:1.3\\(0.1\\):*:*:*:*:*:*:*",
+      "cpeNameId": "0C7B5E74-8370-4C44-A643-867865A2FD7B"
+    },
+    {
+      "cpeName": "cpe:2.3:a:cisco:ucs_central_software:1.3\\(0.99\\):*:*:*:*:*:*:*",
+      "cpeNameId": "78CDE070-ECED-45BD-8714-5B98CF14DF95"
     },
     {
       "cpeName": "cpe:2.3:a:cisco:ucs_central_software:1.3\\(1a\\):*:*:*:*:*:*:*",
@@ -164,28 +180,36 @@
       "cpeNameId": "4E0154BF-5C28-4144-9101-36256259ECDE"
     },
     {
-      "cpeName": "cpe:2.3:a:cisco:ucs_central_software:4.0:*:*:*:*:*:*:*",
-      "cpeNameId": "F089A4A2-6F03-4DAC-9CBF-8450D7B7159C"
+      "cpeName": "cpe:2.3:a:cisco:ucs_central_software:2.1:*:*:*:*:*:*:*",
+      "cpeNameId": "3B612920-3137-4ED4-8C78-200667A74F37"
     },
     {
-      "cpeName": "cpe:2.3:a:cisco:ucs_central_software:4.0\\(4o\\):*:*:*:*:*:*:*",
-      "cpeNameId": "716E5699-89D1-4D00-B03B-6D3EC79E02C8"
+      "cpeName": "cpe:2.3:a:cisco:ucs_central_software:2.1\\(1a\\):*:*:*:*:*:*:*",
+      "cpeNameId": "2F910A3F-C52C-4A38-8AA0-926FE330252F"
     },
     {
-      "cpeName": "cpe:2.3:a:cisco:ucs_central_software:4.1:*:*:*:*:*:*:*",
-      "cpeNameId": "68921FB5-7133-4677-B621-9C374A1AE67D"
+      "cpeName": "cpe:2.3:a:cisco:ucs_central_software:2.1\\(1b\\):*:*:*:*:*:*:*",
+      "cpeNameId": "7D570855-3632-49FA-A69C-8DD19B78C17D"
     },
     {
-      "cpeName": "cpe:2.3:a:cisco:ucs_central_software:4.1\\(3k\\):*:*:*:*:*:*:*",
-      "cpeNameId": "E59BE016-FEE8-4231-96F1-E3404EEF2C1F"
+      "cpeName": "cpe:2.3:a:cisco:ucs_central_software:2.1\\(1c\\):*:*:*:*:*:*:*",
+      "cpeNameId": "B75E2334-B579-48AE-84F6-45365D59AA03"
     },
     {
-      "cpeName": "cpe:2.3:a:cisco:ucs_central_software:4.2:*:*:*:*:*:*:*",
-      "cpeNameId": "B9FB2804-4026-45DE-9688-55975142F31C"
+      "cpeName": "cpe:2.3:a:cisco:ucs_central_software:2.1\\(2a\\):*:*:*:*:*:*:*",
+      "cpeNameId": "DA74ECDC-6E6D-41C9-969D-20EB82930C8E"
     },
     {
-      "cpeName": "cpe:2.3:a:cisco:ucs_central_software:4.2\\(2d\\):*:*:*:*:*:*:*",
-      "cpeNameId": "E3DF6775-ED12-4466-BD64-E67E2C3D8706"
+      "cpeName": "cpe:2.3:a:cisco:ucs_central_software:2.1\\(2b\\):*:*:*:*:*:*:*",
+      "cpeNameId": "2EA3F4D0-2E98-4AB9-B789-34F971B2AE13"
+    },
+    {
+      "cpeName": "cpe:2.3:a:cisco:ucs_central_software:2.1\\(2c\\):*:*:*:*:*:*:*",
+      "cpeNameId": "7CC61DB6-4F90-44EB-BACF-8D6FC57D6382"
+    },
+    {
+      "cpeName": "cpe:2.3:a:cisco:ucs_central_software:2.2\\(1a\\)a:*:*:*:*:*:*:*",
+      "cpeNameId": "B393472A-56B5-497E-808E-30F967B93F90"
     }
   ]
 }

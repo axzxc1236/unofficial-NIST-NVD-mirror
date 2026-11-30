@@ -2,11 +2,11 @@
   "deprecated": false,
   "cpeName": "cpe:2.3:a:cisco:ucs_central_software:1.1\\(1a\\):*:*:*:*:*:*:*",
   "cpeNameId": "9CA4847B-A3DE-4C8B-A0EC-726A5A3EC6A1",
-  "lastModified": "2025-06-18T18:33:11.530",
+  "lastModified": "2026-11-30T17:23:46.227",
   "created": "2025-06-18T18:33:11.530",
   "titles": [
     {
-      "title": "Cisco UCS Central Software 1.1(1a)",
+      "title": "Cisco Unified Computing System (UCS) Central Software 1.1(1a)",
       "lang": "en"
     }
   ],
@@ -22,6 +22,16 @@
     {
       "ref": "https://www.cisco.com/c/en/us/td/docs/unified_computing/ucs/release/notes/RN-CiscoUCSCentral_1-1.html",
       "type": "Version"
+    },
+    {
+      "ref": "https://www.cisco.com/c/en/us/support/servers-unified-computing/ucs-central-software/series.html",
+      "type": "Version"
+    }
+  ],
+  "deprecates": [
+    {
+      "cpeName": "cpe:2.3:a:cisco:unified_computing_system_central_software:1.1\\(1a\\):*:*:*:*:*:*:*",
+      "cpeNameId": "BE945F7D-8FC7-49E5-861F-8BDC3D9F1583"
     }
   ]
 }

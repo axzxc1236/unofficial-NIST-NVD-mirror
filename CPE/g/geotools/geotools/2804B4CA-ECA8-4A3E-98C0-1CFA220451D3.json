@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:geotools:geotools:31.0:rc:*:*:*:*:*:*",
   "cpeNameId": "2804B4CA-ECA8-4A3E-98C0-1CFA220451D3",
-  "lastModified": "2024-07-02T14:37:49.540",
+  "lastModified": "2026-11-30T19:11:06.747",
   "created": "2024-07-02T14:37:49.540",
   "titles": [
     {
@@ -18,6 +18,12 @@
     {
       "ref": "https://github.com/geotools/geotools/security/advisories/GHSA-w3pj-wh35-fq8w",
       "type": "Advisory"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:osgeo:geotools:31.0:rc:*:*:*:*:*:*",
+      "cpeNameId": "48542AF9-82E5-4DCE-9D0A-DA2B60E6A669"
     }
   ]
 }

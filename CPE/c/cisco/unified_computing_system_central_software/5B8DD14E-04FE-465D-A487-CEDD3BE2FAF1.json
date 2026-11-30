@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:cisco:unified_computing_system_central_software:1.4\\(1a\\):*:*:*:*:*:*:*",
   "cpeNameId": "5B8DD14E-04FE-465D-A487-CEDD3BE2FAF1",
-  "lastModified": "2016-06-29T17:27:31.757",
+  "lastModified": "2026-11-30T17:23:46.227",
   "created": "2016-06-29T17:27:31.757",
   "titles": [
     {
@@ -14,6 +14,12 @@
     {
       "ref": "http://www.cisco.com/c/en/us/support/servers-unified-computing/ucs-c-series-rack-mount-standalone-server-software/tsd-products-support-series-home.html",
       "type": "Vendor"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:cisco:ucs_central_software:1.4\\(1a\\):*:*:*:*:*:*:*",
+      "cpeNameId": "406D3C54-348E-4E7A-B5AD-9747C3667220"
     }
   ]
 }
