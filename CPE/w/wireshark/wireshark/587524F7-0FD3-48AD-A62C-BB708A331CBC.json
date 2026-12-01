@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:wireshark:wireshark:4.2.7:*:*:*:*:*:*:*",
   "cpeNameId": "587524F7-0FD3-48AD-A62C-BB708A331CBC",
-  "lastModified": "2024-12-11T17:04:57.690",
+  "lastModified": "2026-12-01T19:06:14.640",
   "created": "2024-12-11T17:04:57.690",
   "titles": [
     {
@@ -14,6 +14,12 @@
     {
       "ref": "https://www.wireshark.org/security/wnpa-sec-2024-11.html",
       "type": "Advisory"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:wireshark:wireshark:4.2.7:-:*:*:*:*:*:*",
+      "cpeNameId": "A56D493B-AA2E-4107-BC97-2391855C3D59"
     }
   ]
 }

@@ -1,13 +1,25 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:wireshark:wireshark:4.2.12:*:*:*:*:*:*:*",
   "cpeNameId": "B56367E2-E3FF-40EA-8C6F-7F79777CD4EC",
-  "lastModified": "2025-08-11T17:55:12.270",
+  "lastModified": "2026-12-01T19:06:14.640",
   "created": "2025-08-11T17:55:12.270",
   "titles": [
     {
       "title": "Wireshark 4.2.12",
       "lang": "en"
+    }
+  ],
+  "refs": [
+    {
+      "ref": "https://www.wireshark.org/security/wnpa-sec-2025-02.html",
+      "type": "Advisory"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:wireshark:wireshark:4.2.12:-:*:*:*:*:*:*",
+      "cpeNameId": "82E55937-032F-4E91-914B-EC5523AA7866"
     }
   ]
 }

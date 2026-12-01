@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:wireshark:wireshark:4.0.6:*:*:*:*:*:*:*",
   "cpeNameId": "C3DE9CF1-5BF9-498E-AC30-E6670B313E5E",
-  "lastModified": "2023-06-15T16:26:01.797",
+  "lastModified": "2026-12-01T19:06:14.640",
   "created": "2023-06-06T16:36:01.187",
   "titles": [
     {
@@ -14,6 +14,12 @@
     {
       "ref": "http://www.wireshark.org/docs/relnotes/",
       "type": "Change Log"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:wireshark:wireshark:4.0.6:-:*:*:*:*:*:*",
+      "cpeNameId": "1F32AEB2-726F-4DC1-8E33-629B06AF98BC"
     }
   ]
 }

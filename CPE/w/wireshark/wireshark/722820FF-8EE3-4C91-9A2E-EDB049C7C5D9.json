@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:wireshark:wireshark:4.2.9:*:*:*:*:*:*:*",
   "cpeNameId": "722820FF-8EE3-4C91-9A2E-EDB049C7C5D9",
-  "lastModified": "2025-08-11T17:55:12.270",
+  "lastModified": "2026-12-01T19:06:14.640",
   "created": "2025-08-11T17:55:12.270",
   "titles": [
     {
@@ -18,6 +18,12 @@
     {
       "ref": "https://www.wireshark.org/",
       "type": "Vendor"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:wireshark:wireshark:4.2.9:-:*:*:*:*:*:*",
+      "cpeNameId": "F499505B-0362-49A8-91F6-7F12C67F086B"
     }
   ]
 }
