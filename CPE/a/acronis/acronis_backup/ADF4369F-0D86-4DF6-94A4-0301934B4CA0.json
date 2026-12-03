@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:acronis:acronis_backup:1.9.4:*:*:*:*:cpanel:*:*",
   "cpeNameId": "ADF4369F-0D86-4DF6-94A4-0301934B4CA0",
-  "lastModified": "2026-09-17T17:04:15.270",
+  "lastModified": "2026-12-03T19:36:22.583",
   "created": "2026-09-17T17:04:15.270",
   "titles": [
     {
@@ -18,6 +18,12 @@
     {
       "ref": "https://www.acronis.com/en/integrations/cpanel/",
       "type": "Product"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:acronis:acronis_backup:1.9.4:-:*:*:*:cpanel:*:*",
+      "cpeNameId": "10A755C0-8F7F-4BC6-A04F-48C02872ED77"
     }
   ]
 }
