@@ -3,11 +3,15 @@
   "criteria": "cpe:2.3:a:microsoft:powershell:*:*:*:*:*:*:*:*",
   "versionStartIncluding": "7.6",
   "versionEndExcluding": "7.6.10",
-  "lastModified": "2026-12-03T19:57:46.480",
+  "lastModified": "2026-12-07T18:09:47.020",
   "cpeLastModified": "2026-12-03T19:57:46.480",
   "created": "2026-12-03T19:57:46.480",
   "status": "Active",
   "matches": [
+    {
+      "cpeName": "cpe:2.3:a:microsoft:powershell:7.6:-:*:*:*:*:*:*",
+      "cpeNameId": "A572FFF4-2E94-455D-BAA9-A48C37ECC048"
+    },
     {
       "cpeName": "cpe:2.3:a:microsoft:powershell:7.6:preview1:*:*:*:*:*:*",
       "cpeNameId": "92EFC5F5-D911-4D06-8308-B887CD81B4F1"
@@ -45,8 +49,20 @@
       "cpeNameId": "70DF2F28-85FA-4E68-BC81-1C3229538535"
     },
     {
+      "cpeName": "cpe:2.3:a:microsoft:powershell:7.6.6:*:*:*:*:*:*:*",
+      "cpeNameId": "32747528-CC57-4F85-B1DC-35B5701ACFDC"
+    },
+    {
       "cpeName": "cpe:2.3:a:microsoft:powershell:7.6.7:*:*:*:*:*:*:*",
       "cpeNameId": "1AEC72CF-05D4-46E4-9A95-30E3909EBD99"
+    },
+    {
+      "cpeName": "cpe:2.3:a:microsoft:powershell:7.6.8:*:*:*:*:*:*:*",
+      "cpeNameId": "04BADC8E-5DA7-47AB-8BFA-B1B38D2EB172"
+    },
+    {
+      "cpeName": "cpe:2.3:a:microsoft:powershell:7.6.9:*:*:*:*:*:*:*",
+      "cpeNameId": "72E6A68A-941C-4A92-B4AB-6605D6CB693F"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:microsoft:powershell_core:6.1:*:*:*:*:*:*:*",
   "cpeNameId": "D73004A7-05BC-44F2-AD88-291845505D96",
-  "lastModified": "2021-09-30T16:07:29.797",
+  "lastModified": "2026-12-07T18:02:43.047",
   "created": "2018-09-07T20:07:55.187",
   "titles": [
     {
@@ -22,6 +22,12 @@
     {
       "ref": "https://www.tenforums.com/tutorials/126551-install-powershell-core-windows.html",
       "type": "Product"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:microsoft:powershell:6.1:-:*:*:*:*:*:*",
+      "cpeNameId": "4ABEFBBB-12B9-4AEC-8694-2554460F1BCA"
     }
   ],
   "deprecates": [

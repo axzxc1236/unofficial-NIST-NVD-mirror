@@ -2,7 +2,7 @@
   "deprecated": false,
   "cpeName": "cpe:2.3:a:microsoft:powershell:7.0.5:*:*:*:*:*:*:*",
   "cpeNameId": "40C1FF99-8263-435D-83D8-6128FD4C0CB9",
-  "lastModified": "2021-10-20T18:21:12.303",
+  "lastModified": "2026-12-07T18:02:43.047",
   "created": "2021-10-19T18:03:56.497",
   "titles": [
     {
@@ -14,6 +14,12 @@
     {
       "ref": "https://github.com/PowerShell/PowerShell/",
       "type": "Version"
+    }
+  ],
+  "deprecates": [
+    {
+      "cpeName": "cpe:2.3:a:microsoft:powershell_core:7.0.5:*:*:*:*:*:*:*",
+      "cpeNameId": "BE26EDB5-806B-41C6-8367-7DBF552F44DF"
     }
   ]
 }
