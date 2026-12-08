@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:arm:mbed_tls:2.19.0:*:*:*:*:*:*:*",
   "cpeNameId": "363FCFFA-BC19-4C8F-AF54-E75771AEE27F",
-  "lastModified": "2020-04-01T14:25:43.630",
+  "lastModified": "2026-12-08T14:50:24.740",
   "created": "2020-04-01T14:25:43.630",
   "titles": [
     {
@@ -22,6 +22,12 @@
     {
       "ref": "https://tls.mbed.org/tech-updates/releases",
       "type": "Version"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:trustedfirmware:mbed_tls:2.19.0:-:*:*:*:*:*:*",
+      "cpeNameId": "E73CA8B0-696A-46FE-A17A-BEF3E9E79DC3"
     }
   ],
   "deprecates": [
