@@ -1,0 +1,33 @@
+{
+  "deprecated": false,
+  "cpeName": "cpe:2.3:a:microsoft:windows_defender_engine:1.1.23060.3001:*:*:*:*:*:*:*",
+  "cpeNameId": "E528A9FA-2A1B-43D3-A5A5-906119F63B6B",
+  "lastModified": "2026-12-09T20:33:23.130",
+  "created": "2026-12-09T20:33:23.130",
+  "titles": [
+    {
+      "title": "Microsoft Windows Defender Engine 1.1.23060.3001",
+      "lang": "en"
+    }
+  ],
+  "refs": [
+    {
+      "ref": "https://www.tenable.com/plugins/nessus/179675",
+      "type": "Advisory"
+    },
+    {
+      "ref": "https://www.microsoft.com/en-us/wdsi/defenderupdates",
+      "type": "Product"
+    },
+    {
+      "ref": "https://learn.microsoft.com/en-us/defender-endpoint/msda-updates-previous-versions-technical-upgrade-support",
+      "type": "Change Log"
+    }
+  ],
+  "deprecates": [
+    {
+      "cpeName": "cpe:2.3:a:microsoft:windows_defender:1.1.23060.3001:*:*:*:*:*:*:*",
+      "cpeNameId": "0AD00147-D6E8-42F1-A2E8-5BF356C5D1F7"
+    }
+  ]
+}
