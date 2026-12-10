@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:o:microsoft:azure_devops_server:2020.1.2:patch3:*:*:*:*:*:*",
   "cpeNameId": "CEB7C24A-5A48-4C69-96A7-C66E235753B3",
-  "lastModified": "2023-02-23T18:36:41.500",
+  "lastModified": "2026-12-10T18:43:39.943",
   "created": "2023-02-22T17:51:02.790",
   "titles": [
     {
@@ -18,6 +18,12 @@
     {
       "ref": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-21553",
       "type": "Advisory"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:microsoft:azure_devops_server:2020.1.2:patch3:*:*:*:*:*:*",
+      "cpeNameId": "CF0AB9E3-1961-44A5-A1D8-BD6879D7FE24"
     }
   ]
 }

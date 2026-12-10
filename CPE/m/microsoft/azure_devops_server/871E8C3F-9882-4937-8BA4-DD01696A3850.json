@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:o:microsoft:azure_devops_server:2022.2.0:patch5:*:*:*:*:*:*",
   "cpeNameId": "871E8C3F-9882-4937-8BA4-DD01696A3850",
-  "lastModified": "2026-12-01T19:37:36.780",
+  "lastModified": "2026-12-10T18:43:39.943",
   "created": "2026-12-01T19:37:36.780",
   "titles": [
     {
@@ -18,6 +18,12 @@
     {
       "ref": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21512",
       "type": "Advisory"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:microsoft:azure_devops_server:2022.2:patch5:*:*:*:*:*:*",
+      "cpeNameId": "2451C11A-A6A9-4A1D-B63A-67043F2BFF12"
     }
   ]
 }

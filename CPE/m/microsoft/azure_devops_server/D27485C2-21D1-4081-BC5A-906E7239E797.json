@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:o:microsoft:azure_devops_server:2019:-:*:*:*:*:*:*",
   "cpeNameId": "D27485C2-21D1-4081-BC5A-906E7239E797",
-  "lastModified": "2020-07-15T17:36:21.853",
+  "lastModified": "2026-12-10T18:43:39.943",
   "created": "2020-07-15T17:36:21.853",
   "titles": [
     {
@@ -14,6 +14,12 @@
     {
       "ref": "https://docs.microsoft.com/en-us/azure/devops/server/release-notes/azuredevops2019?view=azure-devops",
       "type": "Version"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:microsoft:azure_devops_server:2019:-:*:*:*:*:*:*",
+      "cpeNameId": "2158D69E-CAFF-436F-BC33-AEACF7A1F64A"
     }
   ],
   "deprecates": [

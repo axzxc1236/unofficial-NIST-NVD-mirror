@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:o:microsoft:azure_devops_server:2022:patch1:*:*:*:*:*:*",
   "cpeNameId": "218E74E9-ED5E-480C-A71D-34032110BA07",
-  "lastModified": "2023-02-23T18:36:41.500",
+  "lastModified": "2026-12-10T18:43:39.943",
   "created": "2023-02-21T17:27:05.790",
   "titles": [
     {
@@ -18,6 +18,12 @@
     {
       "ref": "https://learn.microsoft.com/en-us/azure/devops/server/release-notes/azuredevops2022?view=azure-devops",
       "type": "Version"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:microsoft:azure_devops_server:2022:patch1:*:*:*:*:*:*",
+      "cpeNameId": "FA27B332-B657-4BDC-9F42-9475028AFDA4"
     }
   ]
 }

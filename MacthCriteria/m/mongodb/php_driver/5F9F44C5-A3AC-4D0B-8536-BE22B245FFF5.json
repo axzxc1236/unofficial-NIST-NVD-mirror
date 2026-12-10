@@ -3,11 +3,15 @@
   "criteria": "cpe:2.3:a:mongodb:php_driver:*:*:*:*:*:*:*:*",
   "versionStartIncluding": "1.22.0",
   "versionEndExcluding": "2.1.14",
-  "lastModified": "2026-11-22T08:03:26.033",
+  "lastModified": "2026-12-10T17:06:26.843",
   "cpeLastModified": "2026-11-22T08:03:26.033",
   "created": "2026-11-22T08:03:26.033",
   "status": "Active",
   "matches": [
+    {
+      "cpeName": "cpe:2.3:a:mongodb:php_driver:1.22.0:*:*:*:*:mongodb:*:*",
+      "cpeNameId": "CF8C5CFD-B5C2-472A-A258-0CE30BA6ABF3"
+    },
     {
       "cpeName": "cpe:2.3:a:mongodb:php_driver:2.0.0:*:*:*:*:mongodb:*:*",
       "cpeNameId": "7B65C452-8626-4BE8-94C1-DF53D1141E2D"
@@ -45,8 +49,16 @@
       "cpeNameId": "9506C584-A6D2-45A2-B0C1-B065ABCC8F54"
     },
     {
+      "cpeName": "cpe:2.3:a:mongodb:php_driver:2.1.10:*:*:*:*:mongodb:*:*",
+      "cpeNameId": "2971C054-66F1-4237-9424-014C852FDA39"
+    },
+    {
       "cpeName": "cpe:2.3:a:mongodb:php_driver:2.1.11:*:*:*:*:mongodb:*:*",
       "cpeNameId": "4205448F-2FEC-4455-B0EB-844532DE10CE"
+    },
+    {
+      "cpeName": "cpe:2.3:a:mongodb:php_driver:2.1.12:*:*:*:*:mongodb:*:*",
+      "cpeNameId": "7DB24630-EA3C-4E20-9117-CBE213DA5564"
     }
   ]
 }
