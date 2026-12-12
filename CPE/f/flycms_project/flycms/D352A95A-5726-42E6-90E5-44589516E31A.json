@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:flycms_project:flycms:1.0:*:*:*:*:*:*:*",
   "cpeNameId": "D352A95A-5726-42E6-90E5-44589516E31A",
-  "lastModified": "2023-09-27T09:58:03.610",
+  "lastModified": "2026-12-11T15:05:50.267",
   "created": "2023-09-27T09:58:03.610",
   "titles": [
     {
@@ -14,6 +14,12 @@
     {
       "ref": "https://github.com/sunkaifei/FlyCms/blob/master/FlyCms.iml",
       "type": "Project"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:sunkaifei:flycms:1.0:*:*:*:*:*:*:*",
+      "cpeNameId": "76F370ED-6A0C-4758-9061-B0BF05886CA0"
     }
   ]
 }
