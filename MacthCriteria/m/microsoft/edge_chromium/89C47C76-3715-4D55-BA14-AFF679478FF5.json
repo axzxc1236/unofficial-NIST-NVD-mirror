@@ -3,7 +3,7 @@
   "criteria": "cpe:2.3:a:microsoft:edge_chromium:*:*:*:*:*:*:*:*",
   "versionEndExcluding": "134.0.3124.66",
   "lastModified": "2025-08-22T18:25:09.770",
-  "cpeLastModified": "2025-07-09T12:35:33.457",
+  "cpeLastModified": "2026-12-14T19:03:50.953",
   "created": "2025-07-02T17:29:25.113",
   "status": "Active",
   "matches": [
@@ -964,10 +964,6 @@
       "cpeNameId": "4B3D9AF2-59F7-4843-9BAB-51E23CA4C235"
     },
     {
-      "cpeName": "cpe:2.3:a:microsoft:edge_chromium:114.0.1823.82:*:*:*:*:android:*:*",
-      "cpeNameId": "4A92FDED-9626-400E-8624-44BAB201EFC0"
-    },
-    {
       "cpeName": "cpe:2.3:a:microsoft:edge_chromium:114.0.1823.86:*:*:*:-:*:*:*",
       "cpeNameId": "E95722F6-B31B-401B-95C4-2DBFC4532E36"
     },
@@ -1190,6 +1186,10 @@
     {
       "cpeName": "cpe:2.3:a:microsoft:edge_chromium:122.0.2365.113:*:*:*:-:*:*:*",
       "cpeNameId": "F239F9A9-02F3-4848-AAA2-EA8D9798F071"
+    },
+    {
+      "cpeName": "cpe:2.3:a:microsoft:edge_chromium:122.0.2365.120:*:*:*:extended_stable:*:*:*",
+      "cpeNameId": "8946B47A-F86F-4B09-BFB7-7ED8E66A0010"
     },
     {
       "cpeName": "cpe:2.3:a:microsoft:edge_chromium:123.0.2420.53:*:*:*:-:*:*:*",
@@ -1420,6 +1420,10 @@
       "cpeNameId": "9A13F30B-866E-46C6-9B31-7BB9FFA4979B"
     },
     {
+      "cpeName": "cpe:2.3:a:microsoft:edge_chromium:130.0.2849.142:*:*:*:-:*:*:*",
+      "cpeNameId": "458D2FA1-7398-4A68-A4E1-5C33517F8A24"
+    },
+    {
       "cpeName": "cpe:2.3:a:microsoft:edge_chromium:131.0.2903.48:*:*:*:*:*:*:*",
       "cpeNameId": "1AE1F12D-C65C-4FBE-BA00-78078263FE71"
     },
@@ -1456,12 +1460,48 @@
       "cpeNameId": "5D17A9D7-0D51-474A-8EF5-364CE44787EC"
     },
     {
+      "cpeName": "cpe:2.3:a:microsoft:edge_chromium:131.0.2903.146:*:*:*:-:*:*:*",
+      "cpeNameId": "9C8785C3-75A1-4CA6-A892-74D8749E8A94"
+    },
+    {
+      "cpeName": "cpe:2.3:a:microsoft:edge_chromium:131.0.2903.147:*:*:*:-:*:*:*",
+      "cpeNameId": "69A6E301-40C7-444C-AA0D-90F518E1BE93"
+    },
+    {
       "cpeName": "cpe:2.3:a:microsoft:edge_chromium:132.0.2957.115:*:*:*:*:*:*:*",
       "cpeNameId": "9843E906-6B6B-4FE5-9F5D-6FD049409F5F"
     },
     {
+      "cpeName": "cpe:2.3:a:microsoft:edge_chromium:132.0.2957.115:*:*:*:-:*:*:*",
+      "cpeNameId": "2139E3C9-9CE7-4339-89AB-52BF3A2CA0CD"
+    },
+    {
       "cpeName": "cpe:2.3:a:microsoft:edge_chromium:132.0.2957.127:*:*:*:*:*:*:*",
       "cpeNameId": "596F4608-94E1-4129-A182-43BF26FF3EA4"
+    },
+    {
+      "cpeName": "cpe:2.3:a:microsoft:edge_chromium:132.0.2957.127:*:*:*:-:*:*:*",
+      "cpeNameId": "360C7F4D-6816-4ADC-BD5A-887AD352D774"
+    },
+    {
+      "cpeName": "cpe:2.3:a:microsoft:edge_chromium:132.0.2957.140:*:*:*:-:*:*:*",
+      "cpeNameId": "59568391-5BEF-4659-B6DC-C7BF2F8A98C2"
+    },
+    {
+      "cpeName": "cpe:2.3:a:microsoft:edge_chromium:132.0.2957.158:*:*:*:-:*:*:*",
+      "cpeNameId": "1F5506D5-8A8E-4557-92E2-30735F476235"
+    },
+    {
+      "cpeName": "cpe:2.3:a:microsoft:edge_chromium:132.0.2957.164:*:*:*:-:*:*:*",
+      "cpeNameId": "3769EF78-CAE5-4CAF-B45C-0DA98A55E843"
+    },
+    {
+      "cpeName": "cpe:2.3:a:microsoft:edge_chromium:132.0.2957.171:*:*:*:-:*:*:*",
+      "cpeNameId": "3861FDA4-CF6F-4CAD-B21A-2C0BED655B00"
+    },
+    {
+      "cpeName": "cpe:2.3:a:microsoft:edge_chromium:132.0.2957.178:*:*:*:-:*:*:*",
+      "cpeNameId": "57B5742F-6483-49E1-9FCB-8887BC5E875B"
     },
     {
       "cpeName": "cpe:2.3:a:microsoft:edge_chromium:132.0.6834.84:*:*:*:*:*:*:*",
@@ -1472,12 +1512,36 @@
       "cpeNameId": "C454FFCC-9F83-41D7-AB94-0164E641F765"
     },
     {
+      "cpeName": "cpe:2.3:a:microsoft:edge_chromium:133.0.3065.51:*:*:*:-:*:*:*",
+      "cpeNameId": "59A5960D-24BA-40C2-A848-227570CB2EF5"
+    },
+    {
+      "cpeName": "cpe:2.3:a:microsoft:edge_chromium:133.0.3065.59:*:*:*:-:*:*:*",
+      "cpeNameId": "482CE81D-5C34-4438-A825-0E4AB1EA933D"
+    },
+    {
       "cpeName": "cpe:2.3:a:microsoft:edge_chromium:133.0.3065.69:*:*:*:-:*:*:*",
       "cpeNameId": "4CD7B5A4-B8E3-4684-9C6B-8F2CC0F8F2EE"
     },
     {
+      "cpeName": "cpe:2.3:a:microsoft:edge_chromium:133.0.3065.82:*:*:*:-:*:*:*",
+      "cpeNameId": "C485A0A5-56AD-4DAE-AD3A-65B8D039F5DB"
+    },
+    {
+      "cpeName": "cpe:2.3:a:microsoft:edge_chromium:133.0.3065.92:*:*:*:-:*:*:*",
+      "cpeNameId": "F2FB8040-B8AD-400B-924E-8D9085A655AE"
+    },
+    {
       "cpeName": "cpe:2.3:a:microsoft:edge_chromium:134.0.3124.51:*:*:*:*:*:*:*",
       "cpeNameId": "6C63CE3F-E161-4CEC-B761-362C05581289"
+    },
+    {
+      "cpeName": "cpe:2.3:a:microsoft:edge_chromium:134.0.3124.51:*:*:*:-:*:*:*",
+      "cpeNameId": "EAB4697E-40A3-412E-8836-0401E6529979"
+    },
+    {
+      "cpeName": "cpe:2.3:a:microsoft:edge_chromium:134.0.3124.62:*:*:*:-:*:*:*",
+      "cpeNameId": "CA933F66-9A0B-4177-B969-2E42A542DC0C"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:microsoft:power_apps:-:*:*:*:*:*:*:*",
   "cpeNameId": "4E106290-A29F-4C12-A451-4B77DB3E5FCD",
-  "lastModified": "2023-07-27T18:25:20.450",
+  "lastModified": "2026-12-14T16:10:58.970",
   "created": "2023-06-21T18:46:29.073",
   "titles": [
     {
@@ -18,6 +18,12 @@
     {
       "ref": "https://learn.microsoft.com/en-us/power-platform/released-versions/powerapps",
       "type": "Product"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:microsoft:power_apps:-:*:*:*:*:-:*:*",
+      "cpeNameId": "1CE8AE45-BB0E-4246-A761-0ACB48DEAAA2"
     }
   ]
 }
