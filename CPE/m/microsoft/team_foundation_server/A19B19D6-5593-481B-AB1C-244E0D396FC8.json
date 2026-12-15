@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:microsoft:team_foundation_server:2018:2.0:*:*:*:*:*:*",
   "cpeNameId": "A19B19D6-5593-481B-AB1C-244E0D396FC8",
-  "lastModified": "2021-08-13T14:25:11.040",
+  "lastModified": "2026-12-15T19:39:45.350",
   "created": "2019-03-08T03:56:17.473",
   "titles": [
     {
@@ -14,6 +14,12 @@
     {
       "ref": "https://docs.microsoft.com/en-us/visualstudio/releasenotes/tfs2018-relnotes",
       "type": "Change Log"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:microsoft:team_foundation_server:2018:update2.0:*:*:*:*:*:*",
+      "cpeNameId": "1635FCDB-0DB1-4730-9F38-BB61E43B28B6"
     }
   ]
 }

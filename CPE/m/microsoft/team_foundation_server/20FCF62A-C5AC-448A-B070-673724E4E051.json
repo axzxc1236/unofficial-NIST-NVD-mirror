@@ -2,7 +2,7 @@
   "deprecated": false,
   "cpeName": "cpe:2.3:a:microsoft:team_foundation_server:2018:update3.2:*:*:*:*:*:*",
   "cpeNameId": "20FCF62A-C5AC-448A-B070-673724E4E051",
-  "lastModified": "2020-03-26T15:06:20.747",
+  "lastModified": "2026-12-15T19:39:45.350",
   "created": "2020-03-26T15:06:20.747",
   "titles": [
     {
@@ -12,8 +12,14 @@
   ],
   "refs": [
     {
-      "ref": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2020-0758",
-      "type": "Advisory"
+      "ref": "https://learn.microsoft.com/en-us/azure/devops/server/release-notes/tfs2018-relnotes-history?view=azure-devops",
+      "type": "Change Log"
+    }
+  ],
+  "deprecates": [
+    {
+      "cpeName": "cpe:2.3:a:microsoft:team_foundation_server:2018:3.2:*:*:*:*:*:*",
+      "cpeNameId": "19B8EBE7-34EC-45D0-828B-275BDD0B6A48"
     }
   ]
 }
