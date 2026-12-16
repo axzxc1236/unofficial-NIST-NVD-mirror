@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:microsoft:.net_sdk:9.0.100:*:*:*:*:*:*:*",
   "cpeNameId": "0523E508-509F-42F9-86E6-2C29B9DC3FC3",
-  "lastModified": "2026-10-15T14:52:47.763",
+  "lastModified": "2026-12-16T19:57:49.523",
   "created": "2026-10-15T14:52:47.763",
   "titles": [
     {
@@ -22,6 +22,12 @@
     {
       "ref": "https://github.com/dotnet/core/blob/main/release-notes/9.0/9.0.0/9.0.0.md?WT.mc_id=dotnet-35129-website",
       "type": "Version"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:microsoft:.net_sdk:9.0.100:-:*:*:*:*:*:*",
+      "cpeNameId": "E2D3B235-C1B1-45ED-8D78-E02BC04D3E5C"
     }
   ]
 }
