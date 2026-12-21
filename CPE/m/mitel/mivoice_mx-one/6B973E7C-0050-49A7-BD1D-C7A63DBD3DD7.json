@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:mitel:mivoice_mx-one:7.7:*:*:*:*:*:*:*",
   "cpeNameId": "6B973E7C-0050-49A7-BD1D-C7A63DBD3DD7",
-  "lastModified": "2024-09-16T20:24:47.243",
+  "lastModified": "2026-12-21T18:01:33.197",
   "created": "2024-09-16T20:24:47.243",
   "titles": [
     {
@@ -22,6 +22,12 @@
     {
       "ref": "https://www.mitel.com/document-center/business-phone-systems/mivoice-mx-one",
       "type": "Change Log"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:mitel:mivoice_mx-one:7.7:-:*:*:*:*:*:*",
+      "cpeNameId": "E58EA612-4EFD-4AD1-BAC0-90F224FA56D3"
     }
   ]
 }
