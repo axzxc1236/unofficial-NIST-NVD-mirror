@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:ravpage_project:ravpage:2.16:*:*:*:*:wordpress:*:*",
   "cpeNameId": "C5EC8B00-D0C2-4F09-9A8E-9E402EB7D002",
-  "lastModified": "2022-09-20T18:42:16.067",
+  "lastModified": "2026-12-22T18:20:59.927",
   "created": "2022-05-04T16:09:02.500",
   "titles": [
     {
@@ -18,6 +18,12 @@
     {
       "ref": "https://wordpress.org/plugins/ravpage/",
       "type": "Project"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:matiskiba:ravpage:2.16:*:*:*:*:wordpress:*:*",
+      "cpeNameId": "980A529F-741F-438D-A7FB-077B1E8BD9C5"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "deprecated": false,
   "cpeName": "cpe:2.3:a:matiskiba:ravpage:-:*:*:*:*:wordpress:*:*",
   "cpeNameId": "49815E8A-460B-46ED-97AF-B93992EFEE14",
-  "lastModified": "2025-03-25T20:06:26.617",
+  "lastModified": "2026-12-22T18:21:09.473",
   "created": "2025-03-25T20:06:26.617",
   "titles": [
     {
@@ -18,6 +18,12 @@
     {
       "ref": "https://plugins.svn.wordpress.org/ravpage/tags/",
       "type": "Version"
+    }
+  ],
+  "deprecates": [
+    {
+      "cpeName": "cpe:2.3:a:ravpage_project:ravpage:-:*:*:*:*:wordpress:*:*",
+      "cpeNameId": "734F2A60-1BDC-4FB5-AE64-5D91268C5B3B"
     }
   ]
 }
