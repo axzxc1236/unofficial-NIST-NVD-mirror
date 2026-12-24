@@ -2,7 +2,7 @@
   "deprecated": false,
   "cpeName": "cpe:2.3:a:sixapart:movable_type:5.15:*:*:*:*:*:*:*",
   "cpeNameId": "65C058D5-2C83-43B3-8828-E69C58CB5B73",
-  "lastModified": "2019-10-29T18:50:35.557",
+  "lastModified": "2026-12-24T14:54:58.730",
   "created": "2019-10-29T18:50:35.557",
   "titles": [
     {
@@ -12,8 +12,26 @@
   ],
   "refs": [
     {
-      "ref": "https://movabletype.org/documentation/appendices/release-notes/",
-      "type": "Version"
+      "ref": "https://www.movabletype.com/",
+      "type": "Product"
+    },
+    {
+      "ref": "https://www.sixapart.jp/",
+      "type": "Vendor"
+    },
+    {
+      "ref": "https://www.sixapart.jp/movabletype/solutions/mta.html",
+      "type": "Product"
+    },
+    {
+      "ref": "https://github.com/movabletype/movabletype/tags",
+      "type": "Change Log"
+    }
+  ],
+  "deprecates": [
+    {
+      "cpeName": "cpe:2.3:a:sixapart:movabletype:5.15:*:*:*:*:*:*:*",
+      "cpeNameId": "204258C6-46BA-44B5-8DD5-A8DF6C7602D2"
     }
   ]
 }

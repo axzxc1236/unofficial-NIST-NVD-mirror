@@ -2,7 +2,7 @@
   "deprecated": false,
   "cpeName": "cpe:2.3:a:sixapart:movable_type:5.11:*:*:*:*:*:*:*",
   "cpeNameId": "CAB30937-07DF-483C-A9A8-BFA2CDFF72DD",
-  "lastModified": "2012-03-01T00:57:23.143",
+  "lastModified": "2026-12-24T14:54:58.730",
   "created": "2012-03-01T00:57:23.143",
   "titles": [
     {
@@ -12,6 +12,34 @@
     {
       "title": "シックス・アパート Movable Type 5.11",
       "lang": "ja"
+    }
+  ],
+  "refs": [
+    {
+      "ref": "https://www.sixapart.jp/movabletype/solutions/mta.html",
+      "type": "Product"
+    },
+    {
+      "ref": "https://github.com/movabletype/movabletype/tags",
+      "type": "Change Log"
+    },
+    {
+      "ref": "https://movabletype.org/documentation/appendices/release-notes/",
+      "type": "Change Log"
+    },
+    {
+      "ref": "https://www.movabletype.com/",
+      "type": "Product"
+    },
+    {
+      "ref": "https://www.sixapart.jp/",
+      "type": "Vendor"
+    }
+  ],
+  "deprecates": [
+    {
+      "cpeName": "cpe:2.3:a:sixapart:movabletype:5.11:*:*:*:*:*:*:*",
+      "cpeNameId": "2DB7C5D5-1F29-476D-987B-3876DE3C8CE5"
     }
   ]
 }
