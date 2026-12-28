@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:haproxy:aloha:14.5.00.:*:*:*:*:*:*:*",
   "cpeNameId": "D0A7AECD-FC7A-4E6E-B19B-ADC897BE68CE",
-  "lastModified": "2026-02-24T15:49:13.010",
+  "lastModified": "2026-12-28T17:02:21.233",
   "created": "2026-02-24T15:49:13.010",
   "titles": [
     {
@@ -18,6 +18,12 @@
     {
       "ref": "https://www.haproxy.com/documentation/haproxy-aloha/changelog/#version-17.0",
       "type": "Change Log"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:haproxy:aloha:14.5.0:*:*:*:*:*:*:*",
+      "cpeNameId": "A89A78CC-E2E8-45C0-B04E-90BBC7B61FFA"
     }
   ]
 }
