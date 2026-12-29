@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:microsoft:windows_admin_center:1903:*:*:*:*:*:*:*",
   "cpeNameId": "097ABCBB-330F-4BB5-9AB2-CDD7A58A71A6",
-  "lastModified": "2019-12-06T19:12:27.920",
+  "lastModified": "2026-12-29T18:00:35.643",
   "created": "2019-12-06T19:12:27.920",
   "titles": [
     {
@@ -14,6 +14,12 @@
     {
       "ref": "https://docs.microsoft.com/en-us/windows-server/manage/windows-admin-center/overview#release-history",
       "type": "Change Log"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:microsoft:windows_admin_center:1903:*:*:*:*:-:*:*",
+      "cpeNameId": "991C10A9-0F67-4844-9F63-73473F723727"
     }
   ]
 }
