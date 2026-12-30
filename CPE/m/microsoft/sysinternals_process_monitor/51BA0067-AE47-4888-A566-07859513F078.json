@@ -1,8 +1,8 @@
 {
-  "deprecated": false,
+  "deprecated": true,
   "cpeName": "cpe:2.3:a:microsoft:sysinternals_process_monitor:3.94:*:*:*:*:*:*:*",
   "cpeNameId": "51BA0067-AE47-4888-A566-07859513F078",
-  "lastModified": "2023-07-27T18:25:20.450",
+  "lastModified": "2026-12-30T16:49:02.307",
   "created": "2023-06-20T16:04:44.487",
   "titles": [
     {
@@ -14,6 +14,12 @@
     {
       "ref": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-29353",
       "type": "Advisory"
+    }
+  ],
+  "deprecatedBy": [
+    {
+      "cpeName": "cpe:2.3:a:microsoft:sysinternals_process_monitor:3.94:*:*:*:*:windows:*:*",
+      "cpeNameId": "7C04080B-4AD0-4E2C-9F89-73DCA1B75F38"
     }
   ]
 }
